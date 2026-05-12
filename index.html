@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.body{overflow-x: hidden;
+      margin: 0;
+      padding: 0;
+    }
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: cadetblue;
+    color: black;
+    padding: 3px;
+}
+.navbar ul{
+    display: flex;
+    list-style:none;
+    margin-left: 2%;
+}
+.navbar ul li{
+    margin-left: 20px;
+    font-size: larger;  
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: black;
+}
+.description{
+    height: 15%;
+    width: 100%;
+    background-color: lightyellow;
+    color: black;
+    text-align: center;
+    padding-top: 2%;
+    padding-bottom: 2%;
+}
+.description button{
+    height: 60px;
+    width: 180px;
+    background-color: pink;
+    border-radius: 40px;
+    border-width: 5px;
+    font-size: larger;
+}
+.description button:hover{
+    background-color: lightgreen;
+    color: black;
+}
+.menu{
+    height: 450px;
+    width: 350px;
+    background-color: pink;
+    text-align: center;
+    padding-top: 25px;
+    border-width: 5px;
+    border-color: black;
+    border-style: solid;
+    border-radius: 20px;
+    margin-left: 80px;
+    }
+    .cake{
+        display: flex;
+        margin-left: 20px;
+    }
+.menu button{
+    height: 30px;
+    width: 100px;
+    background-color: pink;
+    border-radius: 40px;
+    border-width: 5px;
+    border-style: groove;
+}
+.menu button:hover{
+        background-color: aqua;
+    color: black;
+}
+.menus{
+    text-align: center;
+    color: rgb(98, 12, 98);
+    border-color: grey;
+    border-width: 5px;
+    border-style: solid;
+    background-color: burlywood;
+    padding-bottom: 2%;
+}
+.hero{
+    text-align: center;
+    background-color: rgb(153, 70, 70);
+    padding: 1%;
+    color: lightgreen;
+}
+.hero button{
+    height: 30px;
+    width: 100px;
+    background-color: darkviolet;
+    color: lightsteelblue;
+    border-radius: 40px;
+    border-width: 5px;
+    border-style: groove;
+}
+.hero button:hover{
+    background-color: aqua;
+    color: black;
+}
+.footer{
+    display: flex;
+    background-color: grey;
+
+}
+.footer1{
+    display: inline-flex;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.footer1 .one{
+margin-left: 50px;
+}
+
+.footer1 .two{ 
+    margin-left: 50px;
+    text-decoration: none;
+}
+.two ul li a{
+    text-decoration: none;
+    color: black;
+}
+.two ul li {
+    list-style-type: none;
+}
+.footer1 .three{
+margin-left: 50px;
+}
+.footer1 .four{
+margin-left: 50px;
+}
+.lic{
+    text-align: center;
+    background-color: black;
+    color: blanchedalmond;
+    padding: 1%;
+    margin-top: -1%;
+}
+</style> 
+</head>
+<body>
+<nav class="navbar">
+    <h2>The Cake Shop
+</h2>
+<ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Contact</a></li>
+    <li><a href="#">Login</a></li>
+    <li><a href="#">Cart</a></li>
+</ul>
+</nav> 
+<div class="description">
+    <h1>Freshly Baked Happiness, Daily 🍰</h1>
+    <h3>From velvety cheesecakes to playful cupcakes — taste joy in every bite.</h3>
+    <button>Explore Menu</button>
+</div> 
+<div class="menus">
+    <h1>Best Sellers</h1>
+    <div class="cake">
+<div class="menu">
+    <img src="red velvet.jpg" width="300px" height="300px" alt="Red velvet">
+   <h2>Red Velvet</h2>
+   <p>Silky ganache & moist layers</p>
+   <span <h5>RS.100.00</h5></span>
+   <button>Add to Cart</button>  
+</div> 
+<div class="menu">
+    <img src="WHITE-FOREST-600x600-1.webp" width="300px" height="300px" alt="Red velvet">
+   <h2>White Forest</h2>
+   <p>Silky ganache & moist layers</p>
+   <span <h5>RS.80.00</h5></span>
+   <button>Add to Cart</button>  
+</div> 
+<div class="menu">
+    <img src="black forest.jpg" width="300px" height="300px" alt="Red velvet">
+   <h2>Black Forest</h2>
+   <p>Silky ganache & moist layers</p>
+   <span <h5>RS.80.00</h5></span>
+   <button>Add to Cart</button>  
+</div> 
+</div>
+</div> 
+<div class="hero">
+    <h3>Weekend Delight: Buy 2 Cupcakes, Get 1 Free 🎉</h3>
+    <h1>Valid Sat–Sun, in-store & online.</h1>
+    <button>Shop Now</button>
+</div> 
+<footer>
+    <div class="footer">
+        <div class="footer1">
+    <div class="one">
+        <h3>The Cake Shop</h3>
+        <p>Small-batch cakes, crafted daily with real butter & love</p>
+        <p>Open: Mon–Sun, 9 AM – 9 PM</p>
+    </div>
+    <div class="two">
+        <ul>
+            <h4>Link</h4>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Our story</a></li>
+            <li><a href="#">Cart</a></li>
+        </ul>
+    </div>
+    <div class="three">
+        <h4>Visit</h4>
+        <p>No 286, GST road, Chrompet, chennai- 44</p>
+        <p>+91 9962032034</p>
+        <p>Cakeshop@gmail.com</p>
+    </div>
+    <div class="four">
+        <h4>Subscribe</h4>
+        <input type="text"placeholder="@gmail.com">
+        <button>Join</button>
+    </div>
+    </div>
+    </div>
+</footer>
+<hr>
+<div class="lic">
+<p>© 2025 The Cake Shop · All rights reserved.</p>
+</div>
+
+</body>
+</html>
